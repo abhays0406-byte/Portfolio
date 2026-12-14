@@ -100,7 +100,7 @@ export default function Hero() {
               Get In Touch
             </a>
             <a
-              href="/portfolio/Abhay_Singh_Resume.pdf"
+              href="/Abhay_Singh_Resume.pdf"
               download="Abhay_Singh_Resume.pdf"
               className="flex items-center gap-2 px-6 py-3 text-sm font-semibold text-cyan-400 border border-cyan-500/50 rounded-lg hover:bg-cyan-500/10 transition-all duration-300 group"
             >

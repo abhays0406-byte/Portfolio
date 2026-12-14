@@ -68,7 +68,7 @@ export default function Navbar() {
 
         <div className="hidden md:flex items-center gap-3">
           <a
-            href="/portfolio/Abhay_Singh_Resume.pdf"
+            href="/Abhay_Singh_Resume.pdf"
             download="Abhay_Singh_Resume.pdf"
             className="flex items-center gap-1.5 px-4 py-2 text-sm font-semibold text-cyan-400 border border-cyan-500/40 rounded-lg hover:bg-cyan-500/10 transition-all duration-300 group"
           >
@@ -115,7 +115,7 @@ export default function Navbar() {
               ))}
               <li>
                 <a
-                  href="/portfolio/Abhay_Singh_Resume.pdf"
+                  href="/Abhay_Singh_Resume.pdf"
                   download="Abhay_Singh_Resume.pdf"
                   onClick={() => setMenuOpen(false)}
                   className="flex items-center gap-2 px-6 py-2 text-sm font-semibold text-cyan-400 border border-cyan-500/40 rounded-lg hover:bg-cyan-500/10 transition-all duration-300"
