@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Abhay Singh - Aspiring Software Developer Portfolio" />
+    <title>Abhay Singh | Portfolio</title>
+
+    <!--
+      Security headers via meta tags.
+      NOTE: HTTP response headers (set by your host) are stronger than meta tags.
+      If you migrate to Netlify / Cloudflare Pages, add a _headers file instead
+      and remove these meta equivalents (except CSP, which meta supports well).
+    -->
+
+    <!-- Content Security Policy
+         Allows scripts/styles only from self + trusted CDNs.
+         'unsafe-inline' is required for Vite's injected style tags in dev;
+         the production build inlines nothing, so tighten this after going live
+         by removing 'unsafe-inline' once you verify nothing breaks.
+    -->
+    <meta http-equiv="Content-Security-Policy" content="
+      default-src 'self';
+      script-src  'self' 'unsafe-inline';
+      style-src   'self' 'unsafe-inline' https://fonts.googleapis.com;
+      font-src    'self' https://fonts.gstatic.com;
+      img-src     'self' data: https://avatars.githubusercontent.com https://github.com;
+      connect-src 'self' https://api.github.com https://api.emailjs.com;
+      frame-ancestors 'none';
+      base-uri    'self';
+      form-action 'self';
+    " />
+
+    <!-- Prevent this page being framed (clickjacking) -->
+    <meta http-equiv="X-Frame-Options" content="DENY" />
+
+    <!-- Stop browsers sniffing MIME types -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+
+    <!-- Only send the origin as referrer when crossing to other sites -->
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <!-- Google Fonts — preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
