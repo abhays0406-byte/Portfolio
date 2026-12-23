@@ -1,5 +1,6 @@
 import { motion, useMotionValue, useTransform, useSpring } from 'framer-motion'
 import { FiGithub, FiLinkedin, FiMail, FiDownload } from 'react-icons/fi'
+import { SiLeetcode } from 'react-icons/si'
 import { useState, useEffect, useRef } from 'react'
 
 const roles = [
@@ -113,6 +114,7 @@ export default function Hero() {
             {[
               { icon: <FiGithub size={20} />,   href: 'https://github.com/abhays0406-byte',      label: 'GitHub' },
               { icon: <FiLinkedin size={20} />, href: 'https://www.linkedin.com/in/abhays0406/', label: 'LinkedIn' },
+              { icon: <SiLeetcode size={20} />, href: 'https://leetcode.com/u/abhaysingh0406/',  label: 'LeetCode' },
               { icon: <FiMail size={20} />,     href: 'mailto:abhays0406@gmail.com',             label: 'Email' },
             ].map(({ icon, href, label }) => (
               <a

@@ -1,4 +1,5 @@
 import { FiGithub, FiLinkedin, FiMail, FiHeart } from 'react-icons/fi'
+import { SiLeetcode } from 'react-icons/si'
 
 export default function Footer() {
   const year = new Date().getFullYear()
@@ -18,6 +19,7 @@ export default function Footer() {
           {[
             { icon: <FiGithub size={18} />,   href: 'https://github.com/abhays0406-byte',      label: 'GitHub' },
             { icon: <FiLinkedin size={18} />, href: 'https://www.linkedin.com/in/abhays0406/', label: 'LinkedIn' },
+            { icon: <SiLeetcode size={18} />, href: 'https://leetcode.com/u/abhaysingh0406/',  label: 'LeetCode' },
             { icon: <FiMail size={18} />,     href: 'mailto:abhays0406@gmail.com',             label: 'Email' },
           ].map(({ icon, href, label }) => (
             <a

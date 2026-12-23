@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { motion } from 'framer-motion'
 import emailjs from '@emailjs/browser'
 import { FiMail, FiGithub, FiLinkedin, FiSend, FiCheckCircle, FiAlertCircle } from 'react-icons/fi'
+import { SiLeetcode } from 'react-icons/si'
 import { ScrollReveal, StaggerList, SectionHeading, fadeLeft, fadeRight, scaleIn } from './SectionWrapper'
 
 // Keys are read from .env (VITE_ prefix exposes them to the client bundle).
@@ -38,6 +39,7 @@ const contactLinks = [
   { icon: <FiMail size={20} />,     label: 'Email',    value: 'abhays0406@gmail.com',  href: 'mailto:abhays0406@gmail.com',            color: '#ec4899' },
   { icon: <FiGithub size={20} />,   label: 'GitHub',   value: 'abhays0406-byte',        href: 'https://github.com/abhays0406-byte',     color: '#ffffff' },
   { icon: <FiLinkedin size={20} />, label: 'LinkedIn', value: 'abhays0406',             href: 'https://www.linkedin.com/in/abhays0406/', color: '#0A66C2' },
+  { icon: <SiLeetcode size={20} />, label: 'LeetCode', value: 'abhaysingh0406',         href: 'https://leetcode.com/u/abhaysingh0406/',  color: '#FFA116' },
 ]
 
 export default function Contact() {
